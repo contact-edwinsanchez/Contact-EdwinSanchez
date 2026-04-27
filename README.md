@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Ed (Edwin Sanchez) 👋
 
-<!--
-**contact-edwinsanchez/Contact-EdwinSanchez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔧 Senior IT Professional | NYC/NJ Metro
+📍 10+ years in enterprise IT support, endpoint management & systems administration
+🌐 Bilingual: English & Spanish
 
-Here are some ideas to get you started:
+## 🛠️ Core Stack
+Microsoft 365 · Azure / Entra ID · Intune · Active Directory
+Jamf Pro · Okta · ServiceNow · ConnectWise · PowerShell
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💼 What I Do
+- Enterprise endpoint management (Windows & macOS at scale)
+- Azure AD / Entra ID identity & access management
+- M365 administration & security hardening
+- Executive white-glove IT support
+- IT onboarding/offboarding automation
+- Cross-platform device management (Intune + Jamf)
+
+## 📂 Featured Projects (Coming Soon)
+
+
+## 📜 Certifications (In Progress)
+- ITIL
+- Jamf 100 / 200
+- Microsoft SC-300 (Identity & Access Administrator)
+
+## 📫 Connect
+LinkedIn: https//:www.linkedin.com/in/edwin-sanchez-7a8bb219
+Email: contact.edwin.sanchez@gmail.com
